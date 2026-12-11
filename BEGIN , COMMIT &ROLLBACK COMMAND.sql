@@ -45,3 +45,4 @@ VALUES
 (10, 'Deepa', 18000);
 SELECT * FROM bank_accounts
 ORDER BY account_id;
+SELECT * FROM bank_accounts;
